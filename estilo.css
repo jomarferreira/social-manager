@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; --fundo: #f3f5f7; --cartao: #fff; --texto: #18232f; --suave: #566473; --borda: #d5dce3; --destaque: #0b5c6b; }
+@media (prefers-color-scheme: dark) { :root { --fundo: #11181f; --cartao: #1a242d; --texto: #e7edf2; --suave: #a0afbd; --borda: #32404d; --destaque: #6cc7d6; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+header, footer { padding: 1rem 1.25rem; background: var(--cartao); }
+header { border-bottom: 1px solid var(--borda); }
+footer { border-top: 1px solid var(--borda); color: var(--suave); }
+header nav, footer { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+header nav strong { margin-right: auto; }
+main { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+h1 { line-height: 1.2; margin-top: 0; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+a { color: var(--destaque); }
+.suave { color: var(--suave); }
